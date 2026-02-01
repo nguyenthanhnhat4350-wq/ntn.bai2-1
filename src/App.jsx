@@ -1,35 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react';
+import Students from './Component/Students';
+import './App.css';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div>
+      <Students name="Nguyễn Thanh Nhật" className="26SPIT3" hobby="Ngủ, Chơi game với team và Nấu Ăn" age={17} />
+      <Students name="Lý Tấn Phát" className="26SPIT3" hobby="Anime(Manga)" age={17} />
+      <Students name="Nguyễn Hoàng Cát Tường" className="26SPIT3" hobby="Chơi game(Đọc Manga, Nghe Music)" age={17} />
+      <Students name="Ngô Minh Tâm(Tân)" className="26SPIT3" hobby="Chơi game(Minecraft, PUBG)" age={17} />
+    </div>
+  );
 }
 
-export default App
+export default App;
